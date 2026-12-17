@@ -1,0 +1,20 @@
+{
+  "name": "pyflame",
+  "package": "pyflame",
+  "version": "1.0.0",
+  "title": "مكتبة pyflame للغة APL",
+  "description": "مكتبة pyflame للغة APL. كلمات عربية للغة APL تلف حزمة pyflame.",
+  "entry": "pyflame_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyflame"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyflame"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyflame"
+}
